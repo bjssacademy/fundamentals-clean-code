@@ -398,7 +398,7 @@ displayUserDescription(loadUserProfile, "alan");
 
 This is a Functional Programming approach to Dependency Inversion and Dependency Injection.
 
-An equivalent Object Oriented DI technique exists that uses the keyword `interface` to specify the contract precisely. We need Typescript (or another language) to do that.
+An equivalent Object Oriented DI technique exists that uses the keyword `interface` to specify the contract precisely. We need TypeScript (or another language) to do that.
 
 #### How does it work?
 
@@ -408,7 +408,7 @@ There is an important benefit from using DIP and DI:
 
 > The application can be changed at runtime
 
-When we run the application, we could have either configuration, or user input, allowed to change which version of the dependency we supply. We could offer several different data stores for the profile data, and have the code wire up the correct one at start up. Possibly even re-wiring for each request.
+When we run the application, we could have either configuration, or user input, allowed to change which version of the dependency we supply. We could offer several different data stores for the profile data, and have the code wire up the correct one at startup. Possibly even re-wiring for each request.
 
 The advantages here are flexibility, and the fact that our `application` module is _unaffected_ by this choice. It has no code changes required, and no retesting needed.
 

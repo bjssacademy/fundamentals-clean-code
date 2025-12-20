@@ -44,7 +44,7 @@ An excellent guide to writing clean code. It is packed with techniques, and expl
 
 A reflection on naming things, and what's changed since Clean Code was written. Not much, it turns out, but the reflections on programming as a social activity (names are social) are more important than ever.
 
-- [Meaningful names revisited, Tim Ottinger](https://www.industriallogic.com/blog/meaningful-names-revisited/)
+- [Meaningful Names Revisited, Tim Ottinger](https://www.industriallogic.com/blog/meaningful-names-revisited/)
 
 ## A Philosophy of Software Design, Ousterhout
 
