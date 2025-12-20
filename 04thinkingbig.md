@@ -402,7 +402,7 @@ An equivalent Object Oriented DI technique exists that uses the keyword `interfa
 
 #### How does it work?
 
-The new module `main` passes the dependency in as the first parameter. It chooses the `loadUserProfile` function from `userdata` _ in this instance_. But it could be any function that takes a username and returns user data.
+The new module `main` passes the dependency in as the first parameter (side note: this also is called a [Composition Root](https://blog.ploeh.dk/2011/07/28/CompositionRoot/) site). It chooses the `loadUserProfile` function from `userdata` _ in this instance_. But it could be any function that takes a username and returns user data.
 
 There is an important benefit from using DIP and DI:
 
