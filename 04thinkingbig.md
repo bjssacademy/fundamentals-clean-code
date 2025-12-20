@@ -146,7 +146,7 @@ The fix is to split out the three responsibilities into three separate component
 
 **Do this**.
 
-A change to an SQL query will have _no effect whatsoever_ on the business rules, REST API or user interface. Those things might need to include new features, but the separation of concerns means we can make changes at some other time.
+A change to a SQL query will have _no effect whatsoever_ on the business rules, REST API or user interface. Those things might need to include new features, but the separation of concerns means we can make changes at some other time.
 
 This approach is very common, and a driver towards _three tier architecture_ and _hexagonal architecture_.
 
@@ -303,7 +303,7 @@ Avoiding these _wherever possible_ in our designs makes our code simpler to reas
 
 Anyway. Can we do better?
 
-Going back to design thinking, module `application` only needs to display profile data. It does not need to know where that data came from. It certainly does not _require_ the data to come from an SQL store.
+Going back to design thinking, module `application` only needs to display profile data. It does not need to know where that data came from. It certainly does not _require_ the data to come from a SQL store.
 
 So how about we fix the code, to make that clear:
 
