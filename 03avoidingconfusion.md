@@ -215,7 +215,7 @@ It's possible to write code that has obscure pre-conditions that must be met bef
 
 We should design to avoid this. This is what _designing-out errors_ means.
 
-Take a simple "add two numbers together function". What could possibly go wrong?
+Take a simple "add two numbers together" function. What could possibly go wrong?
 
 ```javascript
 function addNumbers(a, b) {
@@ -253,7 +253,7 @@ and this problem simply can never occur. Attempting to call this with strings wi
 
 ### Defensive programming
 
-JavaScript, bless it, does not offer the support of _strong static types_. That's why Microsoft invented _TYpescript_, which is preferred.
+JavaScript, bless it, does not offer the support of _strong static types_. That's why Microsoft invented _TypeScript_, which is preferred.
 
 > See our guide on TypeScript Fundamentals:
 >
@@ -278,7 +278,7 @@ function addNumbers(a, b) {
 }
 ```
 
-The guard clauses here are an explae of _validator functions_. They will throw an error, rippling up the call stack until something catches it and does something about it.
+The guard clauses here are an example of _validator functions_. They will throw an error, rippling up the call stack until something catches it and does something about it.
 
 This will cause the function to fail early and predictably - rather than late and confusingly.
 

@@ -70,7 +70,7 @@ The bigger failure is when we copy-paste code around.
 
 Suppose we copy-paste a code block three times. Future changes will now need to be made in those three blocks.
 
-However, this won;t happen. Somebody will fail to update one of the blocks.
+However, this won't happen. Somebody will fail to update one of the blocks.
 
 The code has now diverged and is now broken in very difficult to spot ways.
 
@@ -93,7 +93,7 @@ The DRY principle solves problems caused by repeating information. We need a _si
 We can see DRY as an extension to SRP:
 
 - Things that change together should be near to each other
-- Things that _are actually the same idea_ should be the represented by the same code
+- Things that _are actually the same idea_ should be represented by the same code
 
 ## Separation of concerns
 
@@ -116,7 +116,7 @@ This principle is part of five design principles known as the SOLID Principles.
 
 The **Single Responsibility Principle** says that a software component should contain things that need to change together.
 
-All the pieces needed for a _single repsonibility_ of the code should be in a single component. When we need to change anything, we make changes in one place. We also protect the rest of the codebase from having changes scattered about.
+All the pieces needed for a _single responsibility_ of the code should be in a single component. When we need to change anything, we make changes in one place. We also protect the rest of the codebase from having changes scattered about.
 
 ### Too many responsibilities
 
@@ -128,7 +128,7 @@ A counter-example would be a function that does three things:
 
 If we wrote all of those responsibilities into the same function, it would look like this at the design level:
 
-![Too many repsonsibilities](/images/too-many-responsibilities.png)
+![Too many responsibilities](/images/too-many-responsibilities.png)
 
 **Don't do this**.
 
@@ -217,7 +217,7 @@ This is key to minimising disruption caused by changes. This enables agility.
 
 ## Managing Module Dependencies
 
-Applications are built from many modules. Some of them inetract with each other.
+Applications are built from many modules. Some of them interact with each other.
 
 When module A uses module B, then we say _A has a dependency on B_.
 

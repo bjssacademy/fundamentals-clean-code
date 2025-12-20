@@ -126,7 +126,7 @@ function showFizzbuzzResults() {
 
 > Note: that JS as written might not compile. That's due to the multi-line formatting, and JS' legendary insistence on adding semicolons when it feels like it
 
-Already, that is a little easier to read. The complex nested ternary staements now attempt to explain themselves. There is much more we can do here to simplify things, but extracting the conditional expression adds a lot of clarity, simply. Mostly because it _gives us words from the problem domain_ in the code.
+Already, that is a little easier to read. The complex nested ternary statements now attempt to explain themselves. There is much more we can do here to simplify things, but extracting the conditional expression adds a lot of clarity, simply. Mostly because it _gives us words from the problem domain_ in the code.
 
 ### Extract if / else blocks
 
@@ -217,7 +217,7 @@ function canBuyGlue(user) {
 
 Sorry you had to see that. It's something all rookies must go through to qualify. We actually see a lot of that style of coding from applicants to the BJSS Academy, during their Codility test.
 
-To be fair, you will see a _whole lot worse_ over your career. This is just a textbook example. Wait until you get a few pages of nested nonsense that scrolls of the end of the page!
+To be fair, you will see a _whole lot worse_ over your career. This is just a textbook example. Wait until you get a few pages of nested nonsense that scrolls off the end of the page!
 
 Let's assume the above code works.
 
@@ -227,7 +227,7 @@ Can we simplify it?
 
 _Guard clauses_ are a useful pattern where we want to guard some behaviour from being used when it is not relevant.
 
-Guards make use of a sequence of `if` staements that check for the _opposite_ condition of what is needed. The function will immediately `return` if that opposite condition occurs.
+Guards make use of a sequence of `if` statements that check for the _opposite_ condition of what is needed. The function will immediately `return` if that opposite condition occurs.
 
 The above would become:
 
@@ -293,7 +293,7 @@ Here's some code to draw an ASCII-Art square:
 const length = 5;
 
 for (let row = 0; row < length; row++) {
-  for (let col = 0; col < lemgth; col++) {
+  for (let col = 0; col < length; col++) {
     print("*");
   }
 
@@ -305,7 +305,7 @@ We can reduce cognitive load by extracting the inner loop:
 
 ```javascript
 function drawRow(length) {
-  for (let col = 0; col < lemgth; col++) {
+  for (let col = 0; col < length; col++) {
     print("*");
   }
 
@@ -339,7 +339,7 @@ function sayHelloToEveryoneExceptDave(users) {
 }
 ```
 
-Here, it's pretty clear what's going on. The `continue` keyword skips over the part that would write the greeting,. But as that loop body gets a little longer, it gets harder to track which lines execute when and what's in the variables. The fact that we are skipping some of the code execution makes refactoring that loop harder sometimes.
+Here, it's pretty clear what's going on. The `continue` keyword skips over the part that would write the greeting. But as that loop body gets a little longer, it gets harder to track which lines execute when and what's in the variables. The fact that we are skipping some of the code execution makes refactoring that loop harder sometimes.
 
 Let's combine _extracting the loop body_ with _using a guard clause_:
 
@@ -395,7 +395,7 @@ By the way, sorry Dave. At least you got some clean code in the end.
 
 ### Prefer foreach
 
-The most common case of using loops is to _iterate over elemnts_ in an array (or other collection).
+The most common case of using loops is to _iterate over elements_ in an array (or other collection).
 
 The way we normally start out is to use a three-part counting loop, like so:
 
@@ -478,7 +478,7 @@ This is the difference between:
 function trackAircraft(radarSamples, previousTrack) {
   // ... this is probably going to be hard
   //
-  // so make sure to decompose into simpler sub-steps!
+  // so make sure to decompose it into simpler sub-steps!
 }
 ```
 
@@ -494,7 +494,7 @@ To avoid accidental complexity:
 
 - Use the simplest algorithm
 - Be explicit about every step taken
-- Use the fewest programmaing elements
+- Use the fewest programming elements
 - Prefer the most widely understood syntax
 
 ![Say no to accidental complexity](/images/complexity.jpg)

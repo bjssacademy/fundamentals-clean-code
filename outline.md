@@ -43,7 +43,7 @@ Errors - callbacks
 
 - Example
 
-Errors - exceptions “cannot fulfil contract”
+Errors - exceptions “cannot fulfill contract”
 
 - Meyer, Eiffel OOSC
 - Some people just won’t listen to this, so you’ve already lost the battle.
