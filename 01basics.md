@@ -20,7 +20,7 @@ We see a variable declared and initialised to zero.
 
 _Why is `t` there? What does `t` represent?_
 
-The meaning of `t` is unclear. It could be anything. Not good when we are in ahurry to understand the code!
+The meaning of `t` is unclear. It could be anything. Not good when we are in a hurry to understand the code!
 
 The simplest way to help our readers is to name the variable for what it holds.
 

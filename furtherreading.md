@@ -10,7 +10,7 @@ Refactoring by Martin Fowler is the classic guide to improving the design of cod
 
 Refactoring consists of working in a series of small, repeatable steps that will change the structure of a program, without changing what it does.
 
-The chapter thinking small outlines severl of the more common refactoring steps.
+The chapter thinking small outlines several of the more common refactoring steps.
 
 **This is essential reading for every developer**
 
@@ -44,7 +44,7 @@ An excellent guide to writing clean code. It is packed with techniques, and expl
 
 A reflection on naming things, and what's changed since Clean Code was written. Not much, it turns out, but the reflections on programming as a social activity (names are social) are more important than ever.
 
-- [Meaningful names revisted, Tim Ottinger](https://www.industriallogic.com/blog/meaningful-names-revisited/)
+- [Meaningful Names Revisited, Tim Ottinger](https://www.industriallogic.com/blog/meaningful-names-revisited/)
 
 ## A Philosophy of Software Design, Ousterhout
 

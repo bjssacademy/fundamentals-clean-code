@@ -103,7 +103,7 @@ Simple code has great value. We can see some of the qualities of simple code in 
 - It uses simpler syntax. One example: replace nested ternary expressions with if/return
 - It removes the unnecessary 'optimisation' (ahem) surrounding the "zz"
 - Each line does less. This reduces _cognitive load_
-- The flow of exeuction is straightforward
+- The flow of execution is straightforward
 - Helper functions give names that _explain_ the steps of the solution
 
 In many ways, this second code block is _better_. Yes, that is subjective. Yes, against some measures, the first block wins out.

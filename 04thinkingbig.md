@@ -70,7 +70,7 @@ The bigger failure is when we copy-paste code around.
 
 Suppose we copy-paste a code block three times. Future changes will now need to be made in those three blocks.
 
-However, this won;t happen. Somebody will fail to update one of the blocks.
+However, this won't happen. Somebody will fail to update one of the blocks.
 
 The code has now diverged and is now broken in very difficult to spot ways.
 
@@ -93,7 +93,7 @@ The DRY principle solves problems caused by repeating information. We need a _si
 We can see DRY as an extension to SRP:
 
 - Things that change together should be near to each other
-- Things that _are actually the same idea_ should be the represented by the same code
+- Things that _are actually the same idea_ should be represented by the same code
 
 ## Separation of concerns
 
@@ -116,7 +116,7 @@ This principle is part of five design principles known as the SOLID Principles.
 
 The **Single Responsibility Principle** says that a software component should contain things that need to change together.
 
-All the pieces needed for a _single repsonibility_ of the code should be in a single component. When we need to change anything, we make changes in one place. We also protect the rest of the codebase from having changes scattered about.
+All the pieces needed for a _single responsibility_ of the code should be in a single component. When we need to change anything, we make changes in one place. We also protect the rest of the codebase from having changes scattered about.
 
 ### Too many responsibilities
 
@@ -128,7 +128,7 @@ A counter-example would be a function that does three things:
 
 If we wrote all of those responsibilities into the same function, it would look like this at the design level:
 
-![Too many repsonsibilities](/images/too-many-responsibilities.png)
+![Too many responsibilities](/images/too-many-responsibilities.png)
 
 **Don't do this**.
 
@@ -146,7 +146,7 @@ The fix is to split out the three responsibilities into three separate component
 
 **Do this**.
 
-A change to an SQL query will have _no effect whatsoever_ on the business rules, REST API or user interface. Those things might need to include new features, but the separation of concerns means we can make changes at some other time.
+A change to a SQL query will have _no effect whatsoever_ on the business rules, REST API or user interface. Those things might need to include new features, but the separation of concerns means we can make changes at some other time.
 
 This approach is very common, and a driver towards _three tier architecture_ and _hexagonal architecture_.
 
@@ -217,7 +217,7 @@ This is key to minimising disruption caused by changes. This enables agility.
 
 ## Managing Module Dependencies
 
-Applications are built from many modules. Some of them inetract with each other.
+Applications are built from many modules. Some of them interact with each other.
 
 When module A uses module B, then we say _A has a dependency on B_.
 
@@ -303,7 +303,7 @@ Avoiding these _wherever possible_ in our designs makes our code simpler to reas
 
 Anyway. Can we do better?
 
-Going back to design thinking, module `application` only needs to display profile data. It does not need to know where that data came from. It certainly does not _require_ the data to come from an SQL store.
+Going back to design thinking, module `application` only needs to display profile data. It does not need to know where that data came from. It certainly does not _require_ the data to come from a SQL store.
 
 So how about we fix the code, to make that clear:
 
@@ -398,17 +398,17 @@ displayUserDescription(loadUserProfile, "alan");
 
 This is a Functional Programming approach to Dependency Inversion and Dependency Injection.
 
-An equivalent Object Oriented DI technique exists that uses the keyword `interface` to specify the contract precisely. We need Typescript (or another language) to do that.
+An equivalent Object Oriented DI technique exists that uses the keyword `interface` to specify the contract precisely. We need TypeScript (or another language) to do that.
 
 #### How does it work?
 
-The new module `main` passes the dependency in as the first parameter. It chooses the `loadUserProfile` function from `userdata` _ in this instance_. But it could be any function that takes a username and returns user data.
+The new module `main` passes the dependency in as the first parameter (side note: this also is called a [Composition Root](https://blog.ploeh.dk/2011/07/28/CompositionRoot/) site). It chooses the `loadUserProfile` function from `userdata` _ in this instance_. But it could be any function that takes a username and returns user data.
 
 There is an important benefit from using DIP and DI:
 
 > The application can be changed at runtime
 
-When we run the application, we could have either configuration, or user input, allowed to change which version of the dependency we supply. We could offer several different data stores for the profile data, and have the code wire up the correct one at start up. Possibly even re-wiring for each request.
+When we run the application, we could have either configuration, or user input, allowed to change which version of the dependency we supply. We could offer several different data stores for the profile data, and have the code wire up the correct one at startup. Possibly even re-wiring for each request.
 
 The advantages here are flexibility, and the fact that our `application` module is _unaffected_ by this choice. It has no code changes required, and no retesting needed.
 
